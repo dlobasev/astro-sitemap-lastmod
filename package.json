@@ -1,0 +1,25 @@
+{
+  "name": "astro-sitemap-lastmod",
+  "version": "0.1.0",
+  "description": "Build a URL→lastmod map from git mtime and frontmatter dates for @astrojs/sitemap",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "astro",
+    "sitemap",
+    "lastmod",
+    "seo",
+    "git"
+  ],
+  "license": "MIT"
+}
